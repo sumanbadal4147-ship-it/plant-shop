@@ -1,0 +1,38 @@
+git init
+git add .
+git commit -m "Initial commit - Plant Shop Project"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/plant-shop.git
+git push -u origin main
+https://github.com/YOUR_USERNAME/plant-shop
+npm install gh-pages --save-dev
+"homepage": "https://YOUR_USERNAME.github.io/plant-shop",
+"scripts": {
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d build",
+  "start": "react-scripts start",
+  "build": "react-scripts build"
+}
+npm run deploy
+https://YOUR_USERNAME.github.io/plant-shop
+https://github.com/YOUR_USERNAME/plant-shop
+# GreenLeaf Houseplants Store 🌱
+
+A React + Redux shopping cart application.
+
+## Features
+- Landing page with company info
+- Product listing with categories
+- Add to cart with disabled button
+- Redux-powered cart
+- Quantity increase/decrease
+- Total price calculation
+- Checkout & continue shopping
+
+## Technologies
+- React
+- Redux Toolkit
+- React Router
+
+## Live Demo
+https://YOUR_USERNAME.github.io/plant-shop
